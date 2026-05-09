@@ -4,40 +4,38 @@ import ingredientsImg from '../assets/ingredients-black-seed.png';
 export const products = [
   {
     id: 'signature-growth-elixir',
+    shopifyId: 'gid://shopify/Product/123456789',
     name: 'Signature Growth Elixir',
-    price: 29.99,
+    price: 34.00,
     size: '50ml / 1.7 fl. oz.',
-    shortDescription: 'A potent, nutrient-dense blend of Nigella Sativa and botanical oils designed to revitalize dormant follicles and nourish your scalp.',
-    fullDescription: `Experience the transformative power of 100% Organic Black Seed Oil. Our Signature Growth Elixir isn't just an oil; it's a comprehensive scalp treatment. 
+    shortDescription: 'A nutrient-dense concentrate of Nigella Sativa and restorative botanicals, formulated to ground the scalp and fortify the hair from root to tip.',
+    fullDescription: `The Signature Growth Elixir is a testament to the synergy between ancient botanical wisdom and modern hair science. It is not merely an oil, but a comprehensive scalp therapy. 
 
-Centuries ago, Black Seed Oil (Nigella Sativa) was known as the "Blessed Seed" for its healing properties. Today, we’ve bottled that ancient wisdom for the modern world. Infused with Thymoquinone, a powerful bioactive compound, our elixir targets the root causes of hair thinning and scalp irritation.
-
-Whether you're looking to fill in thinning edges, soothe a persistent itch, or simply achieve a mirror-like shine, the Signature Growth Elixir delivers deep, plant-based nutrition without the weight of synthetic silicons.`,
-    features: [
-      'Thymoquinone Boost: High-concentration active for follicle health.',
-      'Micro-Nourishment: Fatty acids Omega 3, 6, and 9 penetrate deep into the hair shaft.',
-      '100% Botanical: No synthetic fragrances, parabens, or mineral oils.',
-      'Versatile Application: Works as a pre-wash treatment, leave-in shine serum, or beard oil.'
-    ],
+Centuries ago, the Nigella Sativa seed was revered as a panacea. Today, we harness its most potent extract—Thymoquinone—to target the foundations of hair health. This elixir delivers deep, plant-derived micro-nourishment without the weight of synthetic silicons, leaving the scalp balanced and the hair imbued with a quiet, natural radiance.`,
+    experience: {
+      aroma: 'Earthy Nigella grounded by the sharp, herbal clarity of steam-distilled Rosemary.',
+      feel: 'A rich, viscous oil that absorbs intentionally, leaving a silken, non-greasy finish.',
+      result: 'A balanced scalp environment and hair that feels structurally reinforced.'
+    },
     ingredients: [
-      { name: 'Pure Organic Black Seed Oil', desc: 'Cold-pressed to retain maximum potency and bioactive compounds.' },
-      { name: 'Premium Castor Oil', desc: 'Provides a protective barrier and deep hydration to support visible thickness.' },
-      { name: 'Rosemary Essential Oil', desc: 'Enhances scalp circulation and provides a refreshing, natural scent.' },
-      { name: 'Vitamin E (Tocopherol)', desc: 'A powerful antioxidant that defends against environmental stressors and UV damage.' }
+      { name: 'Nigella Sativa (Black Seed Oil)', desc: 'Our star botanical, cold-pressed to preserve Thymoquinone. A powerful antioxidant that calms the scalp.' },
+      { name: 'Ricinus Communis (Castor Oil)', desc: 'An omega-rich humectant that provides a protective sheath around the hair shaft.' },
+      { name: 'Rosmarinus Officinalis (Rosemary)', desc: 'Steam-distilled to capture its invigorating essence. Encourages micro-circulation.' },
+      { name: 'Tocopherol (Vitamin E)', desc: 'A lipid-soluble antioxidant that shields the hair from environmental oxidative stress.' }
     ],
-    usage: [
-      'Patch Test: Before full application, apply a small amount to a discreet area of skin to check for sensitivity.',
-      'Apply: Dispense 3-5 drops into your palms or directly onto the scalp.',
-      'Massage: Using your fingertips, massage the oil into your scalp using gentle, circular motions for 5-10 minutes.',
-      'Wait: Allow the oil to penetrate for at least 30 minutes. For an intensive treatment, leave it in overnight.',
-      'Cleanse: Wash your hair with a gentle shampoo.'
+    ritual: [
+      { title: 'The Prelude', desc: 'Apply a small amount to the inner wrist to ensure harmony with your skin.' },
+      { title: 'The Application', desc: 'Dispense 3-5 drops into the palms. Warm the oil by rubbing your hands together, releasing the herbal aromatics.' },
+      { title: 'The Massage', desc: 'Press into the scalp. Using the pads of your fingers, perform a slow, circular massage for 5-10 minutes.' },
+      { title: 'The Stillness', desc: 'Allow the botanicals to penetrate for a minimum of 30 minutes or as an overnight mask.' },
+      { title: 'The Cleanse', desc: 'Rinse thoroughly with a gentle, sulfate-free cleanser.' }
     ],
     image: productHero,
     ingredientsImage: ingredientsImg,
     reviews: [
-      { rating: 5, author: 'Sarah J.', text: "I've tried everything for my thinning edges, but this is the first product that actually made a difference. My hair feels so much stronger!" },
-      { rating: 5, author: 'Mark R.', text: "The itchy scalp I've had for years is finally gone. Plus, the oil smells amazing and isn't too heavy." },
-      { rating: 4, author: 'Elena V.', text: "Great results after 2 months. My hair is definitely shinier and I'm seeing less shedding in the shower." }
+      { rating: 5, author: 'Adeline V.', text: "A rare find. My scalp feels grounded for the first time in years, and the texture of my hair has a new-found density." },
+      { rating: 5, author: 'Julian M.', text: "The scent alone is a ritual. It’s an essential part of my self-care routine now. Truly transformative." },
+      { rating: 4, author: 'Siena K.', text: "Sophisticated and effective. I noticed significantly less shedding after the second month of consistent use." }
     ]
   }
 ];
