@@ -4,6 +4,7 @@ import { products } from '../data/products';
 import { useCart } from '../context/CartContext';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Plus, Minus, ArrowRight, ShieldCheck, Leaf, Sparkles } from 'lucide-react';
+import { trackProductView } from '../lib/analytics';
 
 const ProductDetail = () => {
   const { id } = useParams();
@@ -14,7 +15,10 @@ const ProductDetail = () => {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-  }, [id]);
+    if (product) {
+      trackProductView(product); // Analytics tracking
+    }
+  }, [id, product]);
 
   if (!product) return null;
 

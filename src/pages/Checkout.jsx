@@ -1,8 +1,9 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
 import { CheckCircle2, Lock, ArrowLeft, CreditCard, Sparkles } from 'lucide-react';
 import { motion } from 'framer-motion';
+import { trackInitiateCheckout, trackPurchase } from '../lib/analytics';
 
 const Checkout = () => {
   const { cart, subtotal, discountAmount, cartTotal, clearCart } = useCart();
@@ -10,14 +11,24 @@ const Checkout = () => {
   const [isProcessing, setIsProcessing] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
 
+  useEffect(() => {
+    if (cart.length > 0) {
+      trackInitiateCheckout(cart, cartTotal);
+    }
+  }, []); // Run once on mount
+
   const shipping = subtotal >= 60 ? 0 : 5.99;
   const total = cartTotal + shipping;
 
   const handleCheckout = (e) => {
     e.preventDefault();
     setIsProcessing(true);
+    
     // Simulate luxury fulfillment process
     setTimeout(() => {
+      const mockOrderId = `HN-${Math.floor(Math.random() * 1000000)}`;
+      trackPurchase(mockOrderId, cart, total); // Analytics tracking
+      
       setIsProcessing(false);
       setIsSuccess(true);
       clearCart();

@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
+import { trackAddToCart } from '../lib/analytics';
 
 const CartContext = createContext();
 
@@ -25,6 +26,7 @@ export const CartProvider = ({ children }) => {
   }, [discountCode]);
 
   const addToCart = (product, quantity = 1) => {
+    trackAddToCart(product, quantity); // Analytics tracking
     setCart(prevCart => {
       const existingItem = prevCart.find(item => item.id === product.id);
       if (existingItem) {
